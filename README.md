@@ -2,6 +2,9 @@
 
 A comprehensive guide to data structures and algorithms for coding interviews, with beginner-friendly explanations, visual diagrams, and clean code examples.
 
+> **New:** [`polytechnique-math/`](polytechnique-math/) is an interactive learning platform for the mathematics curriculum of École polytechnique,
+> with a roadmap, problems with hints and solutions, and problem-solving strategies. See its [README](polytechnique-math/README.md).
+
 ## 📚 Topics
 
 1. **[Arrays](docs/01_arrays.md)** - RAM, Static Arrays, Dynamic Arrays
